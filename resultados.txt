@@ -1,0 +1,27 @@
+
+================================================
+    INFORME LEGENDARIO - EL QUIJOTE PROCESSED
+================================================
+Fecha de generación: 28/4/2026, 13:33:31
+------------------------------------------------
+ESTADÍSTICAS GENERALES:
+- Caracteres: 1040582
+- Palabras totales: 187011
+- Longitud media: 4.41 letras
+
+BÚSQUEDA PERSONALIZADA:
+- La palabra "quijote" aparece: 811 veces
+
+RANKING DE PALABRAS (TOP 10):
+1. su: 1861
+2. le: 1807
+3. lo: 1806
+4. me: 1155
+5. como: 1151
+6. don: 1072
+7. es: 1022
+8. si: 982
+9. más: 964
+10. yo: 949
+================================================
+    
